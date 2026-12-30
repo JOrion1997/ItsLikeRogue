@@ -1,4 +1,4 @@
-from DunGo.CHch import CharGen, AlignMint
+from DunGo.CHch import CharGen, AlignMint, generate_name
 from DunGo.RMrm import generate_valid_dungeon
 from DunGo.PRpr import print_tree, draw_dungeon_graph
 from DunGo.EXex import ExploreIt
@@ -15,17 +15,24 @@ def main():
         App = input("What would you like to do? ").upper()
 
         if App == "TOTAL":
-            NAM = input("Who is adventuring? ")
+            NAM = input("Who is adventuring? (leave blank for random): ").strip()
+            if not NAM:
+                NAM = generate_name()
+                print(f"Your adventurer is: {NAM}")
             STATS = CharGen(NAM, True)
             print(STATS.alignment)
             Dungeon = generate_valid_dungeon(max_deep=10, min_rooms=10)
             ExploreIt(Dungeon, STATS)
         elif App == "DMCHT":
-            STATS = CharGen("Player", True)
+            NAM = input("Who is adventuring? (leave blank for random): ").strip()
+            if not NAM:
+                NAM = generate_name()
+                print(f"Your adventurer is: {NAM}")
+            STATS = CharGen(NAM, True)
             print(STATS)
             Dungeon = generate_valid_dungeon(max_deep=10, min_rooms=10)
             draw_dungeon_graph(Dungeon)
-            ExploreIt(Dungeon)
+            ExploreIt(Dungeon, STATS)
         elif App == "DEATH":
             DSaveSim()  # I should move this to ring_ring
         elif App == "CHAR":

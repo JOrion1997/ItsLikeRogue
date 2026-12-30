@@ -1,0 +1,47 @@
+{
+  "level_0": {
+    "name": "",
+    "level": 0,
+    "race": null,
+    "subrace": null,
+    "class": null,
+    "alignment": null,
+    "size": "medium",
+    "speed": {
+      "walk": 30
+    },
+    "ability_scores": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0
+    },
+    "hp": {
+      "max": 0,
+      "current": 0,
+      "hit_die": 0
+    },
+    "armor_class": {
+      "base": 10,
+      "add_dex": true,
+      "max_dex": null,
+      "shield_bonus": 0,
+      "source": "none"
+    },
+    "proficiency_bonus": 0,
+    "proficiencies": {
+      "armor": [],
+      "weapons": [],
+      "tools": [],
+      "saving_throws": [],
+      "skills": []
+    },
+    "languages": [],
+    "traits": [],
+    "features": [],
+    "actions": [],
+    "items": []
+  }
+}

@@ -1,4 +1,4 @@
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 @dataclass
 class Creature:
@@ -13,7 +13,8 @@ class Creature:
     DEFE: int
     ATK: int
     SPD: int
-    alignment: str = "True Neutral"
+    alignment: str
+    actions: list = field(default_factory=list)
 
     @property
     def is_alive(self) -> bool:

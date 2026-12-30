@@ -1,7 +1,7 @@
 import random
 from dataclasses import dataclass, field
 from typing import Any
-from .ring_ring import roll_dice
+from ring_ring import roll_dice
 
 
 @dataclass

@@ -1,0 +1,61 @@
+{
+  "elf": {
+    "name": "Elf",
+    "size": "medium",
+    "speed": {
+      "walk": 30
+    },
+    "ability_score_increases": {
+      "dex": 2
+    },
+    "skill_proficiencies": [
+      "perception"
+    ],
+    "languages": [
+      "Common",
+      "Elvish"
+    ],
+    "traits": [
+      {
+        "name": "Keen Senses",
+        "description": "You have proficiency in the Perception skill."
+      },
+      {
+        "name": "Fey Ancestry",
+        "description": "You have advantage on saving throws against being charmed, and magic can't put you to sleep.",
+        "save_advantage": ["charmed"],
+        "condition_immunities": ["magical_sleep"]
+      }
+    ],
+    "subraces": {
+      "high_elf": {
+        "name": "High Elf",
+        "ability_score_increases": {
+          "int": 1
+        },
+        "weapon_proficiencies": [
+          "longsword",
+          "shortsword",
+          "shortbow",
+          "longbow"
+        ],
+        "extra_languages": 1,
+        "spellcasting": {
+          "cantrips_known": 1,
+          "spell_list": "wizard",
+          "ability": "int"
+        },
+        "traits": [
+          {
+            "name": "Elf Weapon Training",
+            "description": "You have proficiency with the longsword, shortsword, shortbow, and longbow."
+          },
+          {
+            "name": "Cantrip",
+            "description": "You know one cantrip of your choice from the wizard spell list. Intelligence is your spellcasting ability for it."
+          }
+        ]
+      }
+    }
+  }
+}

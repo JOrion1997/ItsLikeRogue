@@ -1,6 +1,6 @@
 import random
 from typing import Any
-from .ring_ring import roll_dice
+from ring_ring import roll_dice
 from .DeeTeeAyy import Unit
 
 

@@ -25,31 +25,33 @@ def creature_to_unit(creature) -> Unit:
     dex_mod = (creature.dexterity - 10) // 2
     str_mod = (creature.strength - 10) // 2
 
+    actions = getattr(creature, "actions", None) or [
+        {
+            "name": "Weapon Attack",
+            "type": "melee_weapon_attack",
+            "attack_bonus": str_mod + 2,
+            "reach_ft": 5,
+            "targets": 1,
+            "damage": {
+                "average": 4 + str_mod,
+                "dice": 6,
+                "amount": 1,
+                "modifier": str_mod,
+                "type": "slashing",
+            },
+        }
+    ]
+
     return Unit(
         name=creature.name,
         ac=creature.DEFE,
         max_hp=creature.hp,
         hp=creature.hp,
         dex_mod=dex_mod,
-        actions=[
-            {
-                "name": "Weapon Attack",
-                "type": "melee_weapon_attack",
-                "attack_bonus": str_mod + 2,
-                "reach_ft": 5,
-                "targets": 1,
-                "damage": {
-                    "average": 4 + str_mod,
-                    "dice": 6,
-                    "amount": 1,
-                    "modifier": str_mod,
-                    "type": "slashing",
-                },
-            }
-        ],
+        actions=actions,
         is_player=True,
         ality={"style": "naive", "tags": ["melee"]},
-        speed=30,
+        speed=creature.SPD,
     )
 
 

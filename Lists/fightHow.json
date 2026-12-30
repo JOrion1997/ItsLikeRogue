@@ -1,0 +1,76 @@
+{
+  "fighter": {
+    "name": "Fighter",
+    "hit_die": 10,
+    "hp_at_1st_level": {
+      "base": 10,
+      "ability": "con"
+    },
+    "hp_at_higher_levels": {
+      "dice": 10,
+      "average": 6,
+      "ability": "con"
+    },
+    "proficiency_bonus": 2,
+    "proficiencies": {
+      "armor": ["light", "medium", "heavy", "shields"],
+      "weapons": ["simple", "martial"],
+      "tools": [],
+      "saving_throws": ["str", "con"],
+      "skills": {
+        "choose": 2,
+        "options": [
+          "acrobatics",
+          "animal handling",
+          "athletics",
+          "history",
+          "insight",
+          "intimidation",
+          "perception",
+          "survival"
+        ]
+      }
+    },
+    "armor_ac": {
+      "base": 11,
+      "add_dex": true,
+      "max_dex": null,
+      "source": "leather armor"
+    },
+    "shield_bonus": 2,
+    "weapon": {
+      "name": "Shortsword",
+      "type": "melee_weapon_attack",
+      "reach_ft": 5,
+      "stat": "str",
+      "properties": ["finesse", "light"],
+      "damage": {
+        "dice": 6,
+        "amount": 1,
+        "type": "piercing"
+      }
+    },
+    "fighting_style": {
+      "name": "Dueling",
+      "description": "When wielding a melee weapon in one hand and no other weapons, gain a +2 bonus to damage rolls with that weapon.",
+      "damage_bonus": 2,
+      "requires": "one_handed_melee_no_offhand"
+    },
+    "features": [
+      {
+        "name": "Second Wind",
+        "type": "heal",
+        "action_cost": "bonus_action",
+        "uses": 1,
+        "recharge": "short_or_long_rest",
+        "healing": {
+          "dice": 10,
+          "amount": 1,
+          "modifier": 1,
+          "ability": null
+        },
+        "description": "On your turn, use a bonus action to regain 1d10 + fighter level hit points. Regain use after a short or long rest."
+      }
+    ]
+  }
+}
