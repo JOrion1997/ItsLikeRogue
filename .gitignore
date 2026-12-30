@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+DND_old.py
+Battles/elo_rankings.txt
+Battles/teams test.txt

@@ -1,0 +1,1100 @@
+{
+  "Alchem_Dab": {
+    "ability_scores": {
+      "cha": {
+        "modifier": 0,
+        "score": 10
+      },
+      "con": {
+        "modifier": 2,
+        "score": 15
+      },
+      "dex": {
+        "modifier": 1,
+        "score": 13
+      },
+      "int": {
+        "modifier": 2,
+        "score": 15
+      },
+      "str": {
+        "modifier": -1,
+        "score": 8
+      },
+      "wis": {
+        "modifier": 0,
+        "score": 10
+      }
+    },
+    "actions": [
+      {
+        "attack_bonus": 3,
+        "effects": [
+          {
+            "damage": {
+              "amount": 2,
+              "average": 7,
+              "dice": 6,
+              "modifier": 0,
+              "type": "acid"
+            },
+            "name": "Acid"
+          },
+          {
+            "damage": null,
+            "name": "Cold",
+            "status_effect": {
+              "condition": "stunned",
+              "timing": "on_hit"
+            }
+          },
+          {
+            "damage": null,
+            "name": "Fire",
+            "status_effect": {
+              "condition": "burning",
+              "damage": {
+                "amount": 1,
+                "average": 3,
+                "dice": 6,
+                "modifier": 0,
+                "type": "fire"
+              },
+              "timing": "end_of_turn",
+              "until": "doused"
+            }
+          }
+        ],
+        "name": "Alchemical Bottle",
+        "range_ft": 25,
+        "targets": {
+          "radius_ft": 10,
+          "shape": "radius"
+        },
+        "type": "ranged_weapon_attack"
+      },
+      {
+        "attack_bonus": 3,
+        "damage": {
+          "amount": 1,
+          "average": 3,
+          "dice": 4,
+          "modifier": 1,
+          "type": "slashing"
+        },
+        "name": "Sickle",
+        "reach_ft": 5,
+        "targets": 1,
+        "type": "melee_weapon_attack"
+      }
+    ],
+    "alignment": "any",
+    "ality": {
+      "role": "elemental",
+      "style": "tactician",
+      "tags": [
+        "elemental",
+        "tactician"
+      ]
+    },
+    "armor_class": {
+      "source": "studded leather armor",
+      "value": 13
+    },
+    "hit_points": {
+      "amount": 3,
+      "average": 19,
+      "dice": 8,
+      "modifier": 6
+    },
+    "challenge_rating": "1/2",
+
+    "languages": [
+      "Common",
+      "ANY",
+      "ANY"
+    ],
+    "name": "Alchemist Dabbler",
+    "senses": {
+      "passive_perception": 10
+    },
+    "size": [
+      "medium",
+      "small"
+    ],
+    "skills": {
+      "alchemist supplies": 4,
+      "medicine": 2,
+      "nature": 4
+    },
+    "source": "FG",
+    "speed": {
+      "walk": 30
+    },
+    "subtype": "any",
+    "traits": [],
+    "type": "humanoid"
+  },
+  "fixer": {
+    "ability_scores": {
+      "cha": {
+        "modifier": -4,
+        "score": 3
+      },
+      "con": {
+        "modifier": 3,
+        "score": 16
+      },
+      "dex": {
+        "modifier": 3,
+        "score": 16
+      },
+      "int": {
+        "modifier": -4,
+        "score": 3
+      },
+      "str": {
+        "modifier": -2,
+        "score": 6
+      },
+      "wis": {
+        "modifier": -1,
+        "score": 8
+      }
+    },
+    "actions": [
+      {
+        "attack_bonus": 5,
+        "damage": {
+          "amount": 1,
+          "average": 6,
+          "dice": 6,
+          "modifier": 3,
+          "type": "piercing"
+        },
+        "magical": true,
+        "name": "Stab",
+        "reach_ft": 5,
+        "targets": 1,
+        "type": "melee_weapon_attack"
+      },
+      {
+        "attack_bonus": 5,
+        "damage": {
+          "amount": 1,
+          "average": 3,
+          "dice": 6,
+          "modifier": 0,
+          "type": "piercing"
+        },
+        "extra_damage": [
+          {
+            "amount": 1,
+            "average": 2,
+            "dice": 4,
+            "modifier": 0,
+            "type": "force"
+          }
+        ],
+        "magical": true,
+        "name": "Poke",
+        "reach_ft": 5,
+        "save": {
+          "ability": "str",
+          "dc": 15,
+          "on_fail": "pushed 10 feet away from the fixer"
+        },
+        "targets": 1,
+        "type": "melee_weapon_attack"
+      },
+      {
+        "healing": {
+          "amount": 2,
+          "average": 7,
+          "dice": 4,
+          "modifier": 2
+        },
+        "name": "Quick Fix",
+        "range_ft": 5,
+        "target_type": "construct",
+        "targets": 1,
+        "type": "heal",
+        "uses": 2
+      }
+    ],
+    "alignment": "unaligned",
+    "ality": {
+      "role": "support",
+      "style": "tactician",
+      "tags": [
+        "construct",
+        "melee",
+        "support"
+      ]
+    },
+    "armor_class": {
+      "source": "natural armor",
+      "value": 14
+    },
+    "challenge_rating": "1",
+    "condition_immunities": [
+      "charmed",
+      "exhaustion",
+      "frightened",
+      "paralyzed",
+      "petrified",
+      "poisoned"
+    ],
+    "damage_immunities": [
+      "poison",
+      "psychic"
+    ],
+    "damage_resistances": [
+      "bludgeoning from nonmagical attacks",
+      "piercing from nonmagical attacks",
+      "slashing from nonmagical attacks"
+    ],
+    "hit_points": {
+      "amount": 6,
+      "average": 33,
+      "dice": 4,
+      "modifier": 18
+    },
+    "languages": [
+      "understands Stelkin but can't speak"
+    ],
+    "name": "Fixer",
+    "proficiency_bonus": 2,
+    "senses": {
+      "darkvision": 60,
+      "passive_perception": 9
+    },
+    "size": "tiny",
+    "source": "FG",
+    "speed": {
+      "fly": 30,
+      "walk": 5
+    },
+    "subtype": "",
+    "traits": [
+      {
+        "description": "The fixer's weapon attacks are magical.",
+        "name": "Magic Weapons"
+      },
+      {
+        "description": "The fixer does not need to eat, sleep, or breathe. The soul of any creature that dies within 10 feet of the fixer is absorbed by the fixer's soul gem, and the dead creature can't be resurrected until its soul is freed from the gem or the fixer is killed.",
+        "name": "Soul Powered"
+      }
+    ],
+    "type": "construct",
+    "xp": 200
+  },
+  "goblin": {
+    "ability_scores": {
+      "cha": {
+        "modifier": -1,
+        "score": 8
+      },
+      "con": {
+        "modifier": 0,
+        "score": 10
+      },
+      "dex": {
+        "modifier": 2,
+        "score": 14
+      },
+      "int": {
+        "modifier": 0,
+        "score": 10
+      },
+      "str": {
+        "modifier": -1,
+        "score": 8
+      },
+      "wis": {
+        "modifier": -1,
+        "score": 8
+      }
+    },
+    "actions": [
+      {
+        "attack_bonus": 4,
+        "damage": {
+          "amount": 1,
+          "average": 5,
+          "dice": 6,
+          "modifier": 2,
+          "type": "slashing"
+        },
+        "name": "Scimitar",
+        "reach_ft": 5,
+        "targets": 1,
+        "type": "melee_weapon_attack"
+      },
+      {
+        "attack_bonus": 4,
+        "damage": {
+          "amount": 1,
+          "average": 5,
+          "dice": 6,
+          "modifier": 2,
+          "type": "piercing"
+        },
+        "name": "Shortbow",
+        "range_ft": "80/320",
+        "targets": 1,
+        "type": "ranged_weapon_attack"
+      }
+    ],
+    "alignment": "neutral evil",
+    "ality": {
+      "range_pref": "any",
+      "role": "skirmisher",
+      "style": "naive",
+      "tags": [
+        "ranged",
+        "melee",
+        "naive"
+      ]
+    },
+    "armor_class": {
+      "source": "leather armor, shield",
+      "value": 15
+    },
+    "hit_points": {
+      "amount": 2,
+      "average": 7,
+      "dice": 6,
+      "modifier": 0
+    },
+    "languages": [
+      "Common",
+      "Goblin"
+    ],
+    "challenge_rating": "1/4",
+    "name": "Goblin",
+    "senses": {
+      "darkvision": 60,
+      "passive_perception": 9
+    },
+    "size": "small",
+    "skills": {
+      "stealth": 6
+    },
+    "source": "SRD",
+    "speed": {
+      "walk": 30
+    },
+    "subtype": "goblinoid",
+    "traits": [
+      {
+        "description": "disengage",
+        "name": "Nimble Escape"
+      }
+    ],
+    "type": "humanoid"
+  },
+  "gold_shaper": {
+    "ability_scores": {
+      "cha": {
+        "modifier": 3,
+        "score": 16
+      },
+      "con": {
+        "modifier": 2,
+        "score": 14
+      },
+      "dex": {
+        "modifier": 1,
+        "score": 12
+      },
+      "int": {
+        "modifier": 1,
+        "score": 12
+      },
+      "str": {
+        "modifier": 0,
+        "score": 10
+      },
+      "wis": {
+        "modifier": 0,
+        "score": 10
+      }
+    },
+    "actions": [
+      {
+        "attack_type": "ranged",
+        "count": 2,
+        "description": "The gold shaper makes two ranged attacks.",
+        "name": "Multiattack",
+        "type": "multiattack"
+      },
+      {
+        "attack_bonus": 3,
+        "damage": {
+          "amount": 1,
+          "average": 3,
+          "dice": 4,
+          "modifier": 1,
+          "type": "bludgeoning"
+        },
+        "name": "Gold Coin Shot",
+        "range_ft": "30/60",
+        "targets": 1,
+        "type": "ranged_weapon_attack"
+      },
+      {
+        "attack_bonus": 3,
+        "damage": {
+          "amount": 1,
+          "average": 3,
+          "dice": 4,
+          "modifier": 1,
+          "type": "bludgeoning"
+        },
+        "name": "Light Hammer",
+        "range_ft": "20/60",
+        "reach_ft": 5,
+        "targets": 1,
+        "type": "melee_or_ranged_weapon_attack"
+      },
+      {
+        "description": "The gold shaper manipulates a portion of pure gold within 5 feet of them that fits inside a 1-foot cube, moving the gold up to 5 feet. This movement doesn't have enough force to cause damage.",
+        "name": "Move Gold",
+        "type": "utility"
+      },
+      {
+        "description": "The gold shaper manipulates a portion of pure gold within 5 feet of it that fits inside a 1-foot cube, giving the gold a new simple shape that can fit inside a 5-foot cube or repairing damage to it.",
+        "name": "Shape Gold",
+        "type": "utility"
+      }
+    ],
+    "alignment": "any",
+    "ality": {
+      "range_pref": "ranged",
+      "role": "skirmisher",
+      "style": "tactician",
+      "tags": [
+        "humanoid",
+        "ranged"
+      ]
+    },
+    "armor_class": {
+      "source": "",
+      "value": 11
+    },
+    "challenge_rating": "1",
+    "hit_points": {
+      "amount": 8,
+      "average": 52,
+      "dice": 8,
+      "modifier": 16
+    },
+    "languages": [
+      "Common",
+      "any one other language"
+    ],
+    "name": "Gold Shaper",
+    "proficiency_bonus": 2,
+    "senses": {
+      "passive_perception": 10
+    },
+    "size": [
+      "medium",
+      "small"
+    ],
+    "skills": {
+      "arcana": 3,
+      "performance": 5,
+      "sleight of hand": 3
+    },
+    "source": "FG",
+    "speed": {
+      "walk": 30
+    },
+    "subtype": "any",
+    "traits": [
+      {
+        "description": "If no other creatures are within 5 feet of the gold shaper, the gold shaper has advantage on its ranged attack rolls.",
+        "name": "Golden Eyed"
+      }
+    ],
+    "type": "humanoid",
+    "xp": 200
+  },
+  "hobgoblin": {
+    "ability_scores": {
+      "cha": {
+        "modifier": -1,
+        "score": 9
+      },
+      "con": {
+        "modifier": 1,
+        "score": 12
+      },
+      "dex": {
+        "modifier": 1,
+        "score": 12
+      },
+      "int": {
+        "modifier": 0,
+        "score": 10
+      },
+      "str": {
+        "modifier": 1,
+        "score": 13
+      },
+      "wis": {
+        "modifier": 0,
+        "score": 10
+      }
+    },
+    "actions": [
+      {
+        "attack_bonus": 3,
+        "damage": {
+          "amount": 1,
+          "average": 5,
+          "dice": 8,
+          "modifier": 1,
+          "type": "slashing"
+        },
+        "name": "Longsword",
+        "reach_ft": 5,
+        "targets": 1,
+        "type": "melee_weapon_attack",
+        "versatile_damage": {
+          "amount": 1,
+          "average": 6,
+          "dice": 10,
+          "modifier": 1,
+          "type": "slashing"
+        }
+      },
+      {
+        "attack_bonus": 3,
+        "damage": {
+          "amount": 1,
+          "average": 5,
+          "dice": 8,
+          "modifier": 1,
+          "type": "piercing"
+        },
+        "name": "Longbow",
+        "range_ft": "150/600",
+        "targets": 1,
+        "type": "ranged_weapon_attack"
+      }
+    ],
+    "alignment": "lawful evil",
+    "ality": {
+      "range_pref": "any",
+      "role": "soldier",
+      "style": "tactician",
+      "tags": [
+        "humanoid",
+        "goblinoid",
+        "ranged",
+        "melee"
+      ]
+    },
+    "armor_class": {
+      "source": "chain mail, shield",
+      "value": 18
+    },
+    "challenge_rating": "1/2",
+    "hit_points": {
+      "amount": 2,
+      "average": 11,
+      "dice": 8,
+      "modifier": 2
+    },
+    "languages": [
+      "Common",
+      "Goblin"
+    ],
+    "name": "Hobgoblin",
+    "proficiency_bonus": 2,
+    "senses": {
+      "darkvision": 60,
+      "passive_perception": 10
+    },
+    "size": "medium",
+    "source": "SRD",
+    "speed": {
+      "walk": 30
+    },
+    "subtype": "goblinoid",
+    "traits": [
+      {
+        "condition": "ally_within_5ft_of_target",
+        "description": "Once per turn, the hobgoblin can deal an extra 7 (2d6) damage to a creature it hits with a weapon attack if that creature is within 5 feet of an ally of the hobgoblin that isn't incapacitated.",
+        "extra_damage": {
+          "amount": 2,
+          "average": 7,
+          "dice": 6,
+          "modifier": 0
+        },
+        "name": "Martial Advantage",
+        "once_per_turn": true
+      }
+    ],
+    "type": "humanoid",
+    "xp": 100
+  },
+  "soda_slime": {
+    "ability_scores": {
+      "cha": {
+        "modifier": -4,
+        "score": 2
+      },
+      "con": {
+        "modifier": 1,
+        "score": 12
+      },
+      "dex": {
+        "modifier": 1,
+        "score": 12
+      },
+      "int": {
+        "modifier": -4,
+        "score": 3
+      },
+      "str": {
+        "modifier": -1,
+        "score": 8
+      },
+      "wis": {
+        "modifier": -2,
+        "score": 6
+      }
+    },
+    "actions": [
+      {
+        "attack_bonus": 3,
+        "damage": {
+          "amount": 1,
+          "average": 5,
+          "dice": 8,
+          "modifier": 1,
+          "type": "bludgeoning"
+        },
+        "extra_damage": [
+          {
+            "amount": 2,
+            "average": 9,
+            "dice": 8,
+            "modifier": 0,
+            "type": "poison"
+          }
+        ],
+        "name": "Smack",
+        "reach_ft": 5,
+        "targets": 1,
+        "type": "melee_weapon_attack"
+      }
+    ],
+    "alignment": "unaligned",
+    "ality": {
+      "role": "animal",
+      "style": "instinct",
+      "tags": [
+        "animal"
+      ]
+    },
+    "armor_class": {
+      "source": "can armor",
+      "value": 11
+    },
+    "challenge_rating": "1/2",
+    "condition_immunities": [
+      "blinded",
+      "deafened",
+      "exhaustion",
+      "prone"
+    ],
+    "hit_points": {
+      "amount": 5,
+      "average": 17,
+      "dice": 4,
+      "modifier": 5
+    },
+    "languages": [
+      "understands Common but doesn't speak"
+    ],
+    "name": "Soda Slime",
+    "proficiency_bonus": 2,
+    "reactions": [
+      {
+        "description": "When a hostile creature's movement provokes an opportunity attack from the soda slime, it forces the provoking creature to make a DC 12 Dexterity saving throw, causing it to fall prone on a failed save.",
+        "name": "Sticky Tendril",
+        "save": {
+          "ability": "dex",
+          "dc": 12
+        },
+        "status_effect": {
+          "condition": "prone",
+          "timing": "on_failed_save"
+        }
+      }
+    ],
+    "senses": {
+      "blindsight": 60,
+      "passive_perception": 8
+    },
+    "size": "tiny",
+    "skills": {
+      "stealth": 5
+    },
+    "source": "OBO",
+    "speed": {
+      "climb": 10,
+      "walk": 10
+    },
+    "subtype": "",
+    "traits": [
+      {
+        "description": "If the soda slime is motionless at the start of combat, it has advantage on its initiative roll. Moreover, if a creature hasn't observed the soda slime move or act, that creature must succeed on a DC 18 Intelligence (Investigation) check to discern that the soda slime isn't an ordinary soda can.",
+        "name": "False Appearance"
+      },
+      {
+        "damage": {
+          "amount": 1,
+          "average": 6,
+          "dice": 10,
+          "modifier": 1,
+          "type": "force"
+        },
+        "description": "When a soda slime is reduced to 0 hit points, each creature within 10 feet of the soda slime must succeed on a DC 10 Dexterity saving throw or take 6 (1d10 + 1) force damage as it explodes in a fizzy pop.",
+        "name": "Soda Pop",
+        "save": {
+          "ability": "dex",
+          "dc": 10
+        },
+        "targets": {
+          "radius_ft": 10,
+          "shape": "radius"
+        },
+        "trigger": "on_death"
+      },
+      {
+        "description": "The soda slime can occupy the same space as another creature. While in the same space as the soda slime, a creature has disadvantage on attack rolls and Dexterity checks. When a creature leaves the soda slime's space, it must first make a DC 10 Strength (Athletics) check, carrying the slime with it on a failure.",
+        "name": "Sticky Nature"
+      }
+    ],
+    "type": "ooze",
+    "xp": 100
+  },
+    "orc": {
+  "name": "Orc",
+  "source": "SRD",
+  "ality": {
+    "role": "brawler",
+    "style": "instinct",
+    "range_pref": "melee",
+    "tags": ["humanoid", "orc", "melee"]
+  },
+  "size": "medium",
+  "type": "humanoid",
+  "subtype": "orc",
+  "alignment": "chaotic evil",
+  "armor_class": {
+    "value": 13,
+    "source": "hide armor"
+  },
+  "hit_points": {
+    "average": 15,
+    "dice": 8,
+    "amount": 2,
+    "modifier": 6
+  },
+  "speed": {
+    "walk": 30
+  },
+  "ability_scores": {
+    "str": { "score": 16, "modifier": 3 },
+    "dex": { "score": 12, "modifier": 1 },
+    "con": { "score": 16, "modifier": 3 },
+    "int": { "score": 7, "modifier": -2 },
+    "wis": { "score": 11, "modifier": 0 },
+    "cha": { "score": 10, "modifier": 0 }
+  },
+  "skills": {
+    "intimidation": 2
+  },
+  "senses": {
+    "darkvision": 60,
+    "passive_perception": 10
+  },
+  "languages": [
+    "Common",
+    "Orc"
+  ],
+  "challenge_rating": "1/2",
+  "xp": 100,
+  "proficiency_bonus": 2,
+  "traits": [
+    {
+      "name": "Aggressive",
+      "description": "As a bonus action, the orc can move up to its speed toward a hostile creature that it can see."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Greataxe",
+      "type": "melee_weapon_attack",
+      "attack_bonus": 5,
+      "reach_ft": 5,
+      "targets": 1,
+      "damage": {
+        "average": 9,
+        "dice": 12,
+        "amount": 1,
+        "modifier": 3,
+        "type": "slashing"
+      }
+    },
+    {
+      "name": "Javelin",
+      "type": "melee_or_ranged_weapon_attack",
+      "attack_bonus": 5,
+      "reach_ft": 5,
+      "range_ft": "30/120",
+      "targets": 1,
+      "damage": {
+        "average": 6,
+        "dice": 6,
+        "amount": 1,
+        "modifier": 3,
+        "type": "piercing"
+      }
+    }
+  ]
+},
+    "ogre": {
+  "name": "Ogre",
+  "source": "SRD",
+  "ality": {
+    "role": "brute",
+    "style": "instinct",
+    "range_pref": "melee",
+    "tags": ["giant", "melee"]
+  },
+  "size": "large",
+  "type": "giant",
+  "subtype": "",
+  "alignment": "chaotic evil",
+  "armor_class": {
+    "value": 11,
+    "source": "hide armor"
+  },
+  "hit_points": {
+    "average": 59,
+    "dice": 10,
+    "amount": 7,
+    "modifier": 21
+  },
+  "speed": {
+    "walk": 40
+  },
+  "ability_scores": {
+    "str": { "score": 19, "modifier": 4 },
+    "dex": { "score": 8, "modifier": -1 },
+    "con": { "score": 16, "modifier": 3 },
+    "int": { "score": 5, "modifier": -3 },
+    "wis": { "score": 7, "modifier": -2 },
+    "cha": { "score": 7, "modifier": -2 }
+  },
+  "senses": {
+    "darkvision": 60,
+    "passive_perception": 8
+  },
+  "languages": [
+    "Common",
+    "Giant"
+  ],
+  "challenge_rating": "2",
+  "xp": 450,
+  "proficiency_bonus": 2,
+  "traits": [],
+  "actions": [
+    {
+      "name": "Greatclub",
+      "type": "melee_weapon_attack",
+      "attack_bonus": 6,
+      "reach_ft": 5,
+      "targets": 1,
+      "damage": {
+        "average": 13,
+        "dice": 8,
+        "amount": 2,
+        "modifier": 4,
+        "type": "bludgeoning"
+      }
+    },
+    {
+      "name": "Javelin",
+      "type": "melee_or_ranged_weapon_attack",
+      "attack_bonus": 6,
+      "reach_ft": 5,
+      "range_ft": "30/120",
+      "targets": 1,
+      "damage": {
+        "average": 11,
+        "dice": 6,
+        "amount": 2,
+        "modifier": 4,
+        "type": "piercing"
+      }
+    }
+  ]
+},
+    "dire_wolf": {
+  "name": "Dire Wolf",
+  "source": "SRD",
+  "ality": {
+    "role": "animal",
+    "style": "instinct",
+    "range_pref": "melee",
+    "tags": ["beast", "melee", "animal"]
+  },
+  "size": "large",
+  "type": "beast",
+  "subtype": "",
+  "alignment": "unaligned",
+  "armor_class": {
+    "value": 14,
+    "source": "natural armor"
+  },
+  "hit_points": {
+    "average": 37,
+    "dice": 10,
+    "amount": 5,
+    "modifier": 10
+  },
+  "speed": {
+    "walk": 50
+  },
+  "ability_scores": {
+    "str": { "score": 17, "modifier": 3 },
+    "dex": { "score": 15, "modifier": 2 },
+    "con": { "score": 15, "modifier": 2 },
+    "int": { "score": 3, "modifier": -4 },
+    "wis": { "score": 12, "modifier": 1 },
+    "cha": { "score": 7, "modifier": -2 }
+  },
+  "skills": {
+    "perception": 3,
+    "stealth": 4
+  },
+  "senses": {
+    "passive_perception": 13
+  },
+  "languages": [],
+  "challenge_rating": "1",
+  "xp": 200,
+  "proficiency_bonus": 2,
+  "traits": [
+    {
+      "name": "Keen Hearing and Smell",
+      "description": "The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+    },
+    {
+      "name": "Pack Tactics",
+      "description": "The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 feet of the creature and the ally isn't incapacitated."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Bite",
+      "type": "melee_weapon_attack",
+      "attack_bonus": 5,
+      "reach_ft": 5,
+      "targets": 1,
+      "damage": {
+        "average": 10,
+        "dice": 6,
+        "amount": 2,
+        "modifier": 3,
+        "type": "piercing"
+      },
+      "save": {
+        "ability": "str",
+        "dc": 13
+      },
+      "status_effect": {
+        "condition": "prone",
+        "timing": "on_failed_save"
+      }
+    }
+  ]
+},
+    "corrupted_muk": {
+  "name": "Corrupted Muk",
+  "source": "OBO",
+  "ality": {
+    "role": "brute",
+    "style": "instinct",
+    "range_pref": "melee",
+    "tags": ["undead", "melee", "instinct"]
+  },
+  "size": "medium",
+  "type": "undead",
+  "subtype": "",
+  "alignment": "neutral evil",
+  "armor_class": {
+    "value": 11,
+    "source": ""
+  },
+  "hit_points": {
+    "average": 18,
+    "dice": 8,
+    "amount": 4,
+    "modifier": 0
+  },
+  "speed": {
+    "walk": 30
+  },
+  "ability_scores": {
+    "str": { "score": 13, "modifier": 1 },
+    "dex": { "score": 12, "modifier": 1 },
+    "con": { "score": 11, "modifier": 0 },
+    "int": { "score": 3, "modifier": -4 },
+    "wis": { "score": 6, "modifier": -2 },
+    "cha": { "score": 5, "modifier": -3 }
+  },
+  "senses": {
+    "passive_perception": 8
+  },
+  "languages": [],
+  "challenge_rating": "1/4",
+  "xp": 50,
+  "proficiency_bonus": 2,
+  "traits": [
+    {
+      "name": "Endless Resource",
+      "description": "If the Corrupted Muk is standing in a pool of Corruption or is connected to the greater Corruption in some way, it regains 10 hit points at the start of its turn; its Persistent Disease trait also automatically activates immediately after the Corrupted Muk dies."
+    },
+    {
+      "name": "Persistent Disease",
+      "description": "There is a 15 percent chance that 1 week after a Corrupted Muk is killed, a new Corrupted Muk materializes in the location where the previous one died."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Slam",
+      "type": "melee_weapon_attack",
+      "attack_bonus": 3,
+      "reach_ft": 5,
+      "targets": 1,
+      "damage": {
+        "average": 4,
+        "dice": 6,
+        "amount": 1,
+        "modifier": 1,
+        "type": "bludgeoning"
+      }
+    }
+  ]
+}
+}
