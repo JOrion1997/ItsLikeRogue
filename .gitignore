@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ItsLikeRogue local backups & generated logs
+DND_old.py
+Battles/elo_rankings.txt
+Battles/teams test.txt
