@@ -89,6 +89,7 @@ def resolve_action(
     verbose: bool = True,
     all_units: list[Unit] | None = None,
     chosen_effect: dict[str, Any] | None = None,
+    distance_ft: int | None = None,
 ) -> None:
     living_foes = [f for f in foes if f.is_alive]
     if not living_foes:
@@ -120,6 +121,7 @@ def resolve_action(
                 foes,
                 verbose=verbose,
                 all_units=all_units,
+                distance_ft=distance_ft,
             )
         return
     if "attack_bonus" not in action:
@@ -143,11 +145,23 @@ def resolve_action(
     is_magical = action.get("magical", False) or effect.get("magical", False)
 
     for target in targets:
-        d20 = random.randint(1, 20)
+        is_ranged = "ranged" in action.get("type", "")
+        in_melee = distance_ft is not None and distance_ft <= 5
+        has_disadvantage = is_ranged and in_melee
+
+        if has_disadvantage:
+            roll_1 = random.randint(1, 20)
+            roll_2 = random.randint(1, 20)
+            d20 = min(roll_1, roll_2)
+            dis_tag = f" [disadvantage: {roll_1}, {roll_2} -> {d20}]"
+        else:
+            d20 = random.randint(1, 20)
+            dis_tag = ""
+
         to_hit = d20 + action["attack_bonus"]
 
         if d20 == 1 or (d20 != 20 and to_hit < target.ac):
-            log(f"  -> Missed {target.name} (rolled {to_hit} vs AC {target.ac})", verbose)
+            log(f"  -> Missed {target.name} (rolled {to_hit} vs AC {target.ac}){dis_tag}", verbose)
             continue
 
         is_crit = d20 == 20

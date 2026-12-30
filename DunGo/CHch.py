@@ -146,6 +146,7 @@ def apply_class(scores: dict[str, int], class_id: str) -> dict:
         "proficiency_bonus": prof,
         "action": weapon_action,
         "features": list(cls.get("features", [])),
+        "hit_die": cls["hit_die"],
     }
 
 
@@ -217,7 +218,14 @@ def CharGen(
     alignment = AlignMint()
 
     actions = [cls_info["action"]] if class_id else []
-
+    
+    feature_names = (
+        {f["name"] if isinstance(f, dict) else f for f in cls_info.get("features", [])}
+        if class_id
+        else set()
+    )
+    features = {name: 1 for name in feature_names}
+    
     return Creature(
         name=onamae,
         hp=hp,
@@ -232,6 +240,8 @@ def CharGen(
         SPD=speed,
         alignment=alignment,
         actions=actions,
+        features=features,
+        hit_die = cls_info["hit_die"] if class_id else 8
     )
     
 def AlignMint():

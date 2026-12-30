@@ -4,7 +4,7 @@ from .PRpr import draw_dungeon_graph
 from Battles.Loopy import load_monsters, run_dungeon_encounter, MONSTERS_PATH
 
 MONSTER_DATA = load_monsters(MONSTERS_PATH)
-
+LOW_CR = {"0", "1/8", "1/4", "1/2"}
 
 def ExploreIt(Room, player=None):
     currentRoom = Room
@@ -14,7 +14,7 @@ def ExploreIt(Room, player=None):
     steps = 0
     total_rooms = count_rooms(Room)
 # Define your possible room events above the while loop
-    RoomEvents = ["Treasure", "Trap", "Combat"]
+    RoomEvents = ["Treasure", "Trap", "Combat", "Sleep"]
 
     while Inside:
         is_first_visit = id(currentRoom) not in Visited
@@ -31,15 +31,35 @@ def ExploreIt(Room, player=None):
             if "event" not in currentRoom:
                 currentRoom["event"] = random.choice(RoomEvents)
                 print(f"*** Encounter! This room contains: {currentRoom['event']}! ***")
-                if currentRoom["event"] == "Combat" and player is not None:
-                    monster_id = random.choice(list(MONSTER_DATA.keys()))
+
+                if currentRoom["event"] == "Combat":
+                    pool = [
+                        mid for mid, m in MONSTER_DATA.items()
+                        if str(m.get("challenge_rating", "0")) in LOW_CR
+                    ]
+                    monster_id = random.choice(pool)
                     survived = run_dungeon_encounter(player, monster_id, MONSTER_DATA, verbose=True)
                     if not survived:
                         print(f"\n{player.name} was defeated in the dungeon!")
                         Inside = False
                         continue
-            elif is_first_visit is False:
-                print(f"(Room previously had: {currentRoom['event']})")
+                    
+                elif currentRoom["event"] == "Sleep":
+                    con_mod = (player.constitution - 10) // 2
+                    heal_amt = max(1, random.randint(1, player.hit_die) + con_mod)
+                    old_hp = player.hp
+                    player.hp = min(player.max_hp, player.hp + heal_amt)
+                    print(
+                        f"You take a short rest and heal {player.hp - old_hp} HP! "
+                        f"({player.hp}/{player.max_hp} HP)"
+                    )
+
+                    if "Second Wind" in player.features and player.features["Second Wind"] < 1:
+                        player.features["Second Wind"] += 1
+                        print(f"Second Wind recharged! (Charges: {player.features['Second Wind']})")
+
+                elif currentRoom["event"] == "Treasure":
+                    print("You found some treasure!")
         # 2. Show available exits
         exits = currentRoom["children"]
         if currentRoom["type"] == "Stair Case":

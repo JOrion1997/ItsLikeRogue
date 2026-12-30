@@ -45,7 +45,7 @@ def creature_to_unit(creature) -> Unit:
     return Unit(
         name=creature.name,
         ac=creature.DEFE,
-        max_hp=creature.hp,
+        max_hp=creature.max_hp,
         hp=creature.hp,
         dex_mod=dex_mod,
         actions=actions,
@@ -126,8 +126,26 @@ def run_dungeon_encounter(
                 verbose=verbose,
                 all_units=turn_order,
                 chosen_effect=chosen_effect,
+                distance_ft=distance_ft,
             )
             tick_end_of_turn_statuses(unit, verbose=verbose, all_units=turn_order)
+
+            # --- ADD THIS: Auto-trigger Second Wind when player drops to <= 50% HP ---
+            if (
+                fighter_a.is_alive
+                and fighter_a.hp <= fighter_a.max_hp // 2
+                and player_creature.features.get("Second Wind", 0) > 0
+            ):
+                heal_amt = random.randint(1, 10) + 1
+                old_hp = fighter_a.hp
+                fighter_a.hp = min(fighter_a.max_hp, fighter_a.hp + heal_amt)
+                player_creature.features["Second Wind"] -= 1
+                log(
+                    f"  [Second Wind] {fighter_a.name} recovers {fighter_a.hp - old_hp} HP! "
+                    f"({fighter_a.hp}/{fighter_a.max_hp} HP, "
+                    f"{player_creature.features['Second Wind']} charge(s) left)",
+                    verbose,
+                )
 
         round_num += 1
 
@@ -216,6 +234,7 @@ def run_match_1v1(
                 verbose=verbose,
                 all_units=turn_order,
                 chosen_effect=chosen_effect,
+                distance_ft=distance_ft,
             )
             tick_end_of_turn_statuses(unit, verbose=verbose, all_units=turn_order)
 
