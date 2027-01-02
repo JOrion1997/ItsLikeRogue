@@ -1,0 +1,33 @@
+{
+  "pacify_person": {
+    "name": "Pacify Person",
+    "level": 1,
+    "school": "enchantment",
+    "casting_time": "1 action",
+    "range_ft": 60,
+    "components": ["V", "S", "M"],
+    "duration": "1 minute",
+    "concentration": true,
+    "type": "spell",
+    "targets": 1,
+    "target_type": "humanoid",
+    "save": {
+      "ability": "wis",
+      "repeat_at_end_of_turn": true
+    },
+    "damage": null,
+    "status_effect": {
+      "condition": "pacified",
+      "timing": "on_failed_save",
+      "save_to_end": {
+        "ability": "wis",
+        "timing": "end_of_turn"
+      }
+    },
+    "upcast": {
+      "extra_targets_per_level": 1,
+      "max_distance_between_targets_ft": 30
+    },
+    "description": "You attempt to pacify a humanoid you can see within range. The target must make a Wisdom saving throw. If it fails, it is pacified by you until the spell ends: it can't attack, cast a spell that affects an enemy, or deal damage to another creature. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+  }
+}

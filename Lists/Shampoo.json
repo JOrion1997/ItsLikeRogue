@@ -1,0 +1,48 @@
+{
+  "stunned": {
+    "name": "Stunned",
+    "skip_turn": true,
+    "auto_clear_after_turn": true,
+    "log_skip": "{name} is stunned and loses their turn!"
+  },
+  "burning": {
+    "name": "Burning",
+    "end_of_turn_damage": {
+      "dice": 6,
+      "amount": 1,
+      "modifier": 0,
+      "type": "fire"
+    },
+    "action_to_clear": {
+      "ability": "dex",
+      "dc": 10,
+      "log_success": "{name} spends their turn dousing the flames! (DEX {total} vs DC {dc})",
+      "log_fail": "{name} tries to douse the flames and fails! (DEX {total} vs DC {dc})"
+    }
+  },
+  "pacified": {
+    "name": "Pacified",
+    "cant_attack": true,
+    "cant_harm_enemies": true,
+    "repeat_save_end_of_turn": {
+      "ability": "wis",
+      "uses_caster_dc": true
+    },
+    "breaks_on_damage": false
+  },
+  "confused": {
+    "name": "Confused",
+    "turn_behavior": "random_table",
+    "repeat_save_end_of_turn": {
+      "ability": "wis",
+      "uses_caster_dc": true
+    }
+  },
+  "prone": {
+    "name": "Prone",
+    "attack_rolls": "disadvantage",
+    "melee_attacks_against": "advantage",
+    "ranged_attacks_against": "disadvantage",
+    "stand_cost": "half_speed"
+  }
+}

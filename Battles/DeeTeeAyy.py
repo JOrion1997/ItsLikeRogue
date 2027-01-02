@@ -1,7 +1,13 @@
+import json
 import random
 from dataclasses import dataclass, field
+from pathlib import Path
 from typing import Any
 from ring_ring import roll_dice
+
+SPELLS_PATH = Path(__file__).parent.parent / "Lists" / "AlphaBetaGam.json"
+with open(SPELLS_PATH, "r", encoding="utf-8") as f:
+    SPELLS: dict[str, Any] = json.load(f)
 
 
 @dataclass
@@ -10,19 +16,22 @@ class Unit:
     ac: int
     max_hp: int
     hp: int
-    dex_mod: int
     actions: list[dict[str, Any]]
     is_player: bool = False
-    speed: int = 30
     traits: list[dict[str, Any]] = field(default_factory=list)
     statuses: dict[str, dict[str, Any]] = field(default_factory=dict)
     ality: dict[str, Any] = field(default_factory=dict)
-    damage_resistances: set[str] = field(default_factory=set)
-    damage_immunities: set[str] = field(default_factory=set)
-    condition_immunities: set[str] = field(default_factory=set)
-    
-    
-    
+    speed: int = 30
+    damage_immunities: list[str] = field(default_factory=list)
+    damage_resistances: list[str] = field(default_factory=list)
+    condition_immunities: list[str] = field(default_factory=list)
+    ability_mods: dict[str, int] = field(default_factory=dict)
+    spell_slots: dict[str, int] = field(default_factory=dict)
+    spell_save_dc: int = 10
+
+    @property
+    def dex_mod(self) -> int:
+        return self.ability_mods.get("dex", 0)
 
     @property
     def is_alive(self) -> bool:
@@ -52,18 +61,46 @@ class Unit:
         speed_info = data.get("speed", {})
         speed = max(speed_info.values()) if isinstance(speed_info, dict) and speed_info else 30
 
+        ability_mods = {
+            stat: info["modifier"]
+            for stat, info in data.get("ability_scores", {}).items()
+        }
+
+        spell_slots = dict(data.get("spell_slots", {}))
+        spell_save_dc = data.get("spell_save_dc", 10)
+        actions = [dict(a) for a in data.get("actions", [])]
+
+        for spell_id in data.get("spells", []):
+            spell = SPELLS.get(spell_id)
+            if not spell:
+                continue
+
+            action_dict = dict(spell)
+            action_dict["spell_id"] = spell_id
+
+            # Stamp caster's DC onto save-based spells (e.g., Pacify Person)
+            if action_dict.get("save") and "dc" not in action_dict["save"]:
+                action_dict["save"] = {
+                    **action_dict["save"],
+                    "dc": spell_save_dc,
+                }
+
+            actions.append(action_dict)
+
         return cls(
             name=data["name"],
             ac=data["armor_class"]["value"],
             max_hp=max_hp,
             hp=max_hp,
-            dex_mod=data["ability_scores"]["dex"]["modifier"],
-            actions=data["actions"],
+            actions=actions,
             is_player=is_player,
             traits=data.get("traits", []),
             ality=ality,
-            damage_resistances={r.lower() for r in data.get("damage_resistances", [])},
-            damage_immunities={i.lower() for i in data.get("damage_immunities", [])},
-            condition_immunities={c.lower() for c in data.get("condition_immunities", [])},
             speed=speed,
+            damage_immunities=data.get("damage_immunities", []),
+            damage_resistances=data.get("damage_resistances", []),
+            condition_immunities=data.get("condition_immunities", []),
+            ability_mods=ability_mods,
+            spell_slots=spell_slots,
+            spell_save_dc=spell_save_dc,
         )

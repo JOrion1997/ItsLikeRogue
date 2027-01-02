@@ -1096,5 +1096,369 @@
       }
     }
   ]
-}
+},
+"dustbunny": {
+    "name": "Dustbunny",
+    "source": "OBO",
+    "size": "tiny",
+    "type": "elemental",
+    "subtype": "",
+    "alignment": "unaligned",
+    "armor_class": {
+      "value": 12,
+      "source": "natural"
+    },
+    "hit_points": {
+      "average": 2,
+      "dice": 4,
+      "amount": 1,
+      "modifier": 0
+    },
+    "speed": {
+      "walk": 40
+    },
+    "ability_scores": {
+      "str": { "score": 3, "modifier": -4 },
+      "dex": { "score": 15, "modifier": 2 },
+      "con": { "score": 10, "modifier": 0 },
+      "int": { "score": 3, "modifier": -4 },
+      "wis": { "score": 12, "modifier": 1 },
+      "cha": { "score": 7, "modifier": -2 }
+    },
+    "skills": {
+      "perception": 3,
+      "stealth": 4
+    },
+    "senses": {
+      "passive_perception": 13
+    },
+    "languages": [],
+    "challenge_rating": "0",
+    "xp": 10,
+    "proficiency_bonus": 2,
+    "traits": [
+      {
+        "name": "Like the Wind",
+        "description": "The Dust Bunny's movement doesn't provoke opportunity attacks."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Kick",
+        "type": "melee_weapon_attack",
+        "attack_bonus": 0,
+        "reach_ft": 5,
+        "targets": 1,
+        "damage": {
+          "average": 1,
+          "dice": 1,
+          "amount": 1,
+          "modifier": 0,
+          "type": "bludgeoning"
+        }
+      },
+      {
+        "name": "Dust Kick",
+        "type": "save_action",
+        "range_ft": 10,
+        "targets": 1,
+        "save": {
+          "ability": "con",
+          "dc": 11
+        },
+        "damage": null,
+        "status_effect": {
+          "condition": "incapacitated",
+          "timing": "on_failed_save",
+          "duration": "end_of_next_turn"
+        }
+      },
+      {
+        "name": "Jump",
+        "type": "teleport",
+        "range_ft": 20,
+        "targets": 0,
+        "damage": null
+      }
+    ]
+  },
+  "mosslings": {
+    "name": "Mosslings",
+    "source": "OBO",
+    "size": "tiny",
+    "type": "fey",
+    "subtype": "spirit",
+    "alignment": "unaligned",
+    "armor_class": {
+      "value": 9,
+      "source": ""
+    },
+    "hit_points": {
+      "average": 10,
+      "dice": 4,
+      "amount": 4,
+      "modifier": 0
+    },
+    "speed": {
+      "walk": 10
+    },
+    "ability_scores": {
+      "str": { "score": 3, "modifier": -4 },
+      "dex": { "score": 8, "modifier": -1 },
+      "con": { "score": 11, "modifier": 0 },
+      "int": { "score": 10, "modifier": 0 },
+      "wis": { "score": 10, "modifier": 0 },
+      "cha": { "score": 12, "modifier": 1 }
+    },
+    "senses": {
+      "passive_perception": 10
+    },
+    "languages": ["Torum"],
+    "challenge_rating": "0",
+    "xp": 10,
+    "proficiency_bonus": 2,
+    "traits": [],
+    "actions": [
+      {
+        "name": "Perfume Poof",
+        "type": "spell",
+        "spell": "Pacify Person",
+        "at_will": true,
+        "range_ft": 60,
+        "targets": 1,
+        "save": {
+          "ability": "wis",
+          "dc": 11
+        },
+        "damage": null,
+        "status_effect": {
+          "condition": "pacified",
+          "timing": "on_failed_save",
+          "save_to_end": {
+            "ability": "wis",
+            "timing": "end_of_turn"
+          }
+        }
+      }
+    ]
+  },
+  "pest_spirit": {
+    "name": "Pest Spirit",
+    "source": "OBO",
+    "ality": {
+      "role": "skirmisher",
+      "style": "naive",
+      "range_pref": "melee",
+      "tags": ["fey", "spirit", "melee"]
+    },
+    "size": "tiny",
+    "type": "fey",
+    "subtype": "spirit",
+    "alignment": "unaligned",
+    "armor_class": {
+      "value": 11,
+      "source": ""
+    },
+    "hit_points": {
+      "average": 10,
+      "dice": 4,
+      "amount": 4,
+      "modifier": 0
+    },
+    "speed": {
+      "walk": 20,
+      "fly": 20
+    },
+    "ability_scores": {
+      "str": { "score": 3, "modifier": -4 },
+      "dex": { "score": 12, "modifier": 1 },
+      "con": { "score": 11, "modifier": 0 },
+      "int": { "score": 10, "modifier": 0 },
+      "wis": { "score": 10, "modifier": 0 },
+      "cha": { "score": 12, "modifier": 1 }
+    },
+    "senses": {
+      "passive_perception": 10
+    },
+    "languages": ["Torum"],
+    "challenge_rating": "0",
+    "xp": 10,
+    "proficiency_bonus": 2,
+    "traits": [
+      {
+        "name": "Distracting Maneuver",
+        "description": "When the Pest Spirit takes the Dash action, it doesn't provoke opportunity attacks until the end of its turn."
+      },
+      {
+        "name": "Hard to Catch",
+        "description": "The Pest Spirit has advantage on ability checks and saving throws against grapples and other effects that would impede its movement."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Frustration",
+        "type": "save_action",
+        "reach_ft": 5,
+        "targets": 1,
+        "save": {
+          "ability": "wis",
+          "dc": 10
+        },
+        "damage": null,
+        "description": "The Pest Spirit interacts with a creature within 5 feet of it. The target must succeed on a DC 10 Wisdom saving throw or the spirit gains inspiration."
+      }
+    ]
+  },"wandering_door": {
+    "name": "Wandering Door",
+    "source": "OBO",
+    "ality": {
+      "role": "skirmisher",
+      "style": "naive",
+      "range_pref": "melee",
+      "tags": ["construct", "melee"]
+    },
+    "size": "large",
+    "type": "construct",
+    "subtype": "",
+    "alignment": "lawful neutral",
+    "armor_class": {
+      "value": 12,
+      "source": ""
+    },
+    "hit_points": {
+      "average": 8,
+      "dice": 10,
+      "amount": 1,
+      "modifier": 3
+    },
+    "speed": {
+      "walk": 150,
+      "climb": 150
+    },
+    "ability_scores": {
+      "str": { "score": 17, "modifier": 3 },
+      "dex": { "score": 14, "modifier": 2 },
+      "con": { "score": 16, "modifier": 3 },
+      "int": { "score": 14, "modifier": 2 },
+      "wis": { "score": 16, "modifier": 3 },
+      "cha": { "score": 10, "modifier": 0 }
+    },
+    "saving_throws": {
+      "str": 5,
+      "dex": 4,
+      "con": 5,
+      "int": 4,
+      "wis": 5,
+      "cha": 2
+    },
+    "skills": {
+      "acrobatics": 10,
+      "athletics": 11,
+      "perception": 11,
+      "stealth": 10
+    },
+    "damage_immunities": [
+      "all"
+    ],
+    "condition_immunities": [
+      "blinded",
+      "charmed",
+      "deafened",
+      "exhaustion",
+      "frightened",
+      "grappled",
+      "incapacitated",
+      "paralyzed",
+      "petrified",
+      "poisoned",
+      "prone",
+      "restrained",
+      "stunned",
+      "unconscious"
+    ],
+    "senses": {
+      "blindsight": 300,
+      "passive_perception": 21
+    },
+    "languages": [
+      "understands all languages but can't speak"
+    ],
+    "challenge_rating": "0",
+    "xp": 10,
+    "proficiency_bonus": 2,
+    "traits": [
+      {
+        "name": "Dispel Susceptibility",
+        "description": "The Wandering Door becomes a mundane pile of rubble if it's targeted by a Dispel Magic spell of 7th level or higher."
+      },
+      {
+        "name": "Doorway",
+        "description": "A creature that enters the Wandering Door can teleport to any doorway on any plane as if the doorway was planted directly in front of the location. If a creature is not aware of how the door's magic works, it is instead teleported to a random doorway."
+      },
+      {
+        "name": "Immutable Form",
+        "description": "The Wandering Door is immune to any spell or effect that would alter its form."
+      },
+      {
+        "name": "Legendary Resistance (7/Day)",
+        "description": "If the Wandering Door fails a saving throw, it can choose to succeed instead.",
+        "uses": 7
+      },
+      {
+        "name": "Like the Wind",
+        "description": "The Wandering Door's movement doesn't provoke opportunity attacks."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The Wandering Door has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Special Feet",
+        "description": "The Wandering Door can walk on all surfaces, including vertically up walls and on top of water."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Leap!",
+        "type": "utility",
+        "targets": 0,
+        "damage": null,
+        "description": "The Wandering Door leaps 60 feet vertically into the air."
+      },
+      {
+        "name": "Shake!",
+        "type": "save_action",
+        "reach_ft": 5,
+        "targets": 1,
+        "save": {
+          "ability": "str",
+          "dc": 19,
+          "on_fail": "thrown away from the door, landing prone in an unoccupied space within 10 feet of it"
+        },
+        "damage": null,
+        "status_effect": {
+          "condition": "prone",
+          "timing": "on_failed_save"
+        }
+      }
+    ],
+    "reactions": [
+      {
+        "name": "Flee!!!",
+        "description": "If a creature moves within 30 feet of the Wandering Door, it moves up to 100 feet."
+      },
+      {
+        "name": "Shake!",
+        "description": "When a creature lands on top of the Wandering Door, the door shakes violently. All creatures on top of the Wandering Door must succeed on a DC 19 Strength saving throw or be thrown away from the door, landing prone in an unoccupied space within 10 feet of it.",
+        "save": {
+          "ability": "str",
+          "dc": 19
+        },
+        "status_effect": {
+          "condition": "prone",
+          "timing": "on_failed_save"
+        }
+      }
+    ]
+  }
 }

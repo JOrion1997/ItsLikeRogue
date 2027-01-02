@@ -16,11 +16,16 @@ def _all_options(attacker: Unit) -> list[ActionPick]:
     tags = set(attacker.ality.get("tags", []))
     range_pref = attacker.ality.get("range_pref")
 
-    # Only consider actual attacks and multiattacks
-    attack_actions = [
-        a for a in attacker.actions
-        if a.get("type") == "multiattack" or "attack_bonus" in a
-    ]
+    # Only consider actual attacks, multiattacks, and castable spells
+    attack_actions = []
+    for a in attacker.actions:
+        if a.get("type") == "spell":
+            level = a.get("level", 0)
+            if level > 0 and attacker.spell_slots.get(str(level), 0) <= 0:
+                continue  # Out of slots for this spell
+            attack_actions.append(a)
+        elif a.get("type") == "multiattack" or "attack_bonus" in a:
+            attack_actions.append(a)
 
     if range_pref == "ranged" or ("ranged" in tags and "melee" not in tags):
         allowed_actions = [
@@ -103,7 +108,10 @@ def ai_tactician(attacker: Unit, foes: list[Unit]) -> ActionPick:
         dmg, atk_bonus = _expected_damage(attacker, action, effect)
 
         avg_ac = sum(f.ac for f in living) / len(living) if living else 10
-        hit_chance = max(0.05, min(0.95, (21 - (avg_ac - atk_bonus)) / 20))
+        if "attack_bonus" in action or action.get("type") == "multiattack":
+            hit_chance = max(0.05, min(0.95, (21 - (avg_ac - atk_bonus)) / 20))
+        else:
+            hit_chance = 0.6  # baseline for save-based spells/actions
         s = dmg * hit_chance
 
         status_cfg = src.get("status_effect")
@@ -120,6 +128,9 @@ def ai_tactician(attacker: Unit, foes: list[Unit]) -> ActionPick:
             elif cond == "stunned":
                 # Stronger when outnumbered; modest in 1v1 so Acid/Fire still get used
                 s += 2.5 * (len(unaffected) - 1) + 2.0
+            elif cond == "pacified":
+                s += 3.5
+        
 
         # Finishing-blow bonus
         if any(f.hp <= dmg for f in living):

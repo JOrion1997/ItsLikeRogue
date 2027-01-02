@@ -4,7 +4,7 @@ from .PRpr import draw_dungeon_graph
 from Battles.Loopy import load_monsters, run_dungeon_encounter, MONSTERS_PATH
 
 MONSTER_DATA = load_monsters(MONSTERS_PATH)
-LOW_CR = {"0", "1/8", "1/4", "1/2"}
+LOW_CR = {"0", "1/8", "1/4"}
 
 def ExploreIt(Room, player=None):
     currentRoom = Room

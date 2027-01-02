@@ -1,0 +1,739 @@
+=== Elo Tournament (14 monsters, 1750 matches, K=24.0) ===
+
+>>> [SAMPLE] Wandering Door (1204) vs Soda Slime (1302) - Match #636 <<<
+=== Wandering Door vs Soda Slime ===
+
+--- Round 1 ---
+  [Move] Soda Slime closes to 30 ft!
+  [Dash] Soda Slime dashes to 20 ft!
+  [Move] Wandering Door closes to 5 ft!
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (5 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 2 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (CRIT!) (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (CRIT!) (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (6 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 3 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 11 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (4 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 4 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 5 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 5 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 6 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 7 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 8 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 9 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 9 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (8 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 10 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (1 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 11 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 12 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (2 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 13 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (7 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 14 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 11 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 15 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 11 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (16 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 16 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 5 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime succeeds on STR save (19 vs DC 19)!
+
+--- Round 17 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 8 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 18 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 10 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 19 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (10 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 20 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 8 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (17 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 21 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (11 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 22 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (4 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 23 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (1 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 24 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (2 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 25 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 9 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 26 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 8 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (3 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 27 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 8 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (1 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 28 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (4 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 29 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 7 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 30 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 7 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (5 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 31 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 9 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (1 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 32 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 33 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 11 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 34 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (1 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 35 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 7 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 36 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 10 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 37 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 8 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (2 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 38 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 9 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (18 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 39 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 5 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 40 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 7 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (12 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 41 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 42 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (0 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 43 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 44 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 9 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (11 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 45 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (10 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 46 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (14 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 47 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 48 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 10 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 49 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (10 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 50 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 51 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 6 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (6 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 52 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 53 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 11 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (15 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 54 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 8 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (5 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 55 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 4 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (6 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 56 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 57 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 58 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (3 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 59 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 9 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 60 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (11 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 61 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 62 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime succeeds on STR save (19 vs DC 19)!
+
+--- Round 63 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (CRIT!) (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (CRIT!) (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime succeeds on STR save (19 vs DC 19)!
+
+--- Round 64 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 65 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 6 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 66 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 6 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 67 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 7 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 68 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 5 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (11 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 69 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (13 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 70 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 8 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 71 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 5 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 72 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (17 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 73 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 9 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (9 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 74 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 75 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 7 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 76 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 11 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (13 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 77 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 78 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 7 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 79 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 4 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (14 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 80 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 81 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 82 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 5 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 83 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (6 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 84 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 4 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 85 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 4 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 86 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (15 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 87 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 88 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (13 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 89 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (1 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 90 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (10 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 91 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 92 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 93 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (13 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 94 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 95 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (16 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 96 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 10 vs AC 12)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+--- Round 97 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (0 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 98 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (CRIT!) (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (CRIT!) (IMMUNE!)! (8/8 HP)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (13 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 99 ---
+Soda Slime uses Smack!
+  -> Missed Wandering Door (rolled 9 vs AC 12)
+Wandering Door uses Shake!!
+  -> Soda Slime fails STR save (14 vs DC 19)!
+  -> Soda Slime is immune to prone!
+
+--- Round 100 ---
+Soda Slime uses Smack!
+  -> Hit Wandering Door for 0 bludgeoning damage (IMMUNE!)! (8/8 HP)
+  -> Plus 0 poison damage (IMMUNE!)! (8/8 HP)
+Wandering Door uses Leap!!
+  -> The Wandering Door leaps 60 feet vertically into the air.
+
+=== Draw! Time limit reached (100 rounds)! ===
+
+=== Elo Leaderboard ===
+ 1. Ogre                 [CR 2   | SRD ]  1699.6 Elo  (215W - 6L - 24D | 87.8%)
+ 2. Fixer                [CR 1   | FG  ]  1573.8 Elo  (204W - 24L - 31D | 78.8%)
+ 3. Dire Wolf            [CR 1   | SRD ]  1529.1 Elo  (184W - 42L - 13D | 77.0%)
+ 4. Soda Slime           [CR 1/2 | OBO ]  1331.1 Elo  (152W - 63L - 23D | 63.9%)
+ 5. Orc                  [CR 1/2 | SRD ]  1307.4 Elo  (140W - 88L - 22D | 56.0%)
+ 6. Gold Shaper          [CR 1   | FG  ]  1290.7 Elo  (141W - 102L - 23D | 53.0%)
+ 7. Wandering Door       [CR 0   | OBO ]  1244.8 Elo  (0W - 0L - 256D | 0.0%)
+ 8. Alchemist Dabbler    [CR 1/2 | FG  ]  1231.3 Elo  (114W - 125L - 22D | 43.7%)
+ 9. Hobgoblin            [CR 1/2 | SRD ]  1180.4 Elo  (109W - 133L - 12D | 42.9%)
+10. Corrupted Muk        [CR 1/4 | OBO ]  1095.1 Elo  (80W - 121L - 21D | 36.0%)
+11. Goblin               [CR 1/4 | SRD ]  1061.5 Elo  (92W - 168L - 15D | 33.5%)
+12. Dustbunny            [CR 0   | OBO ]   882.9 Elo  (44W - 180L - 18D | 18.2%)
+13. Mosslings            [CR 0   | OBO ]   707.4 Elo  (0W - 202L - 39D | 0.0%)
+14. Pest Spirit          [CR 0   | OBO ]   664.9 Elo  (0W - 221L - 31D | 0.0%)
+
+=== Average Elo by Source ===
+  FG    1365.3 avg Elo  (3 monsters)
+  SRD   1355.6 avg Elo  (5 monsters)
+  OBO    987.7 avg Elo  (6 monsters)
+
+=== Average Elo by CR ===
+  CR 0     875.0 avg Elo  (4 monsters)
+  CR 1/4  1078.3 avg Elo  (2 monsters)
+  CR 1/2  1262.5 avg Elo  (4 monsters)
+  CR 1    1464.6 avg Elo  (3 monsters)
+  CR 2    1699.6 avg Elo  (1 monsters)
